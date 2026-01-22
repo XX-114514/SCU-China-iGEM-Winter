@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>iGEM Modeling Mini Page</title>
+
+    <!-- 把 styles.css 链接进来 -->
+    <!-- <link rel="stylesheet" href="./style.css" /> -->
+  </head>
+  <body>
+    <!-- TODO(学生任务): 后面要加 nav -->
+    <main>
+      <h1>iGEM Modeling: 项目概览</h1>
+      <p>
+        课题示例：用简单 ODE + 参数拟合来描述目标蛋白表达，并输出一个可解释的预测曲线。
+      </p>
+
+      <hr />
+
+      <section>
+        <h2>项目 Logo</h2>
+        <p>请把下面这张图做成圆形头像（Target 版本）。</p>
+        <img
+          src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=480&q=80"
+          alt="Microscope"
+          width="220"
+        />
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>Model Inputs</h2>
+        <ul>
+          <li>诱导剂浓度：0 / 1 / 5 / 10</li>
+          <li>时间点：0h, 2h, 4h, 8h, 12h</li>
+          <li>观测：荧光强度（相对单位）</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Model Outputs</h2>
+        <ol>
+          <li>拟合参数：k1, k2, degradation</li>
+          <li>预测：12 小时后表达量趋势</li>
+        </ol>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>Next Steps</h2>
+
+      </section>
+    </main>
+  </body>
+</html>
